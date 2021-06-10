@@ -15,4 +15,7 @@
 ##### And in the same way hacker programs are launched only a little differently!
 
 * `By Misha Korzhik (Міша Коржик)`
-* `Report bug: misakorzik528@gmail.com` 
+------
+### Report bug for AllHackingTools
+* `misakorzik528@gmail.com`
+* `miguardzecurity@gmail.com`
