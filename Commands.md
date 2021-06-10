@@ -2,11 +2,11 @@
 #### if you do not know how to use termux
 ---
 
-###### 1. Start AllHackingTools
+###### One: Start AllHackingTools
 #### Find the Termux panel option and see what the number is
-###### 2. Start the options
-###### 3. See options Termux commands and see the number is
-###### 4. Write this number and press enter
+###### Two: Start the options
+###### Three: See options Termux commands and see the number is
+###### Four: Write this number and press enter
 #### Everything is almost ready!
 ----
 ##### find the option you want and write the number of the option.  And press enter and it will show you commands in termux
