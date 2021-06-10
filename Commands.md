@@ -5,7 +5,7 @@
 ###### One: Start AllHackingTools
 #### Find the Termux panel option and see what the number is
 ###### Two: Start the options
-###### Three: See options Termux commands and see the number is
+###### Three: See option Termux command and see the number is
 ###### Four: Write this number and press enter
 #### Everything is almost ready!
 ----
