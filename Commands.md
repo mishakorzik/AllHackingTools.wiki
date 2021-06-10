@@ -14,7 +14,8 @@
 -----
 ##### And in the same way hacker programs are launched only a little differently!
 
-* `By Misha Korzhik (Міша Коржик)`
+* `By Misha Korzhik`
+* `Tranks for read`
 ------
 ### Report bug for AllHackingTools
 * `misakorzik528@gmail.com`
