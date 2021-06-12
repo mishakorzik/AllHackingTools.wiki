@@ -13,6 +13,17 @@
 
 > **Three: Everything is ready**
 
+##### I hope you understand at least a little how to use AllHackingTools
+
+* `By mishakorzhik`
+* `Tranks for read`
+
+-------
+##### Report bugs for AllHackingTools
+* `misakorzik528@gmail.com` 
+* `miguardzecurity@gmail.com`
+
+
 
 
 
