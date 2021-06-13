@@ -13,6 +13,26 @@
 
 > **Three: Everything is ready**
 
+-----
+
+#### If everywhere will show: y / n then write: y
+
+> **Manual - No Root**
+
+> **Sudo - Root**
+
+> **y - yes**
+
+> **n - no**
+---------
+#### if you ask: sudo / manual then write: manual
+
+> **If you do not have a root**
+
+#### if you ask: sudo / manual then write: sudo
+
+> **If you have a root**
+
 ##### I hope you understand at least a little how to use AllHackingTools
 
 * `By mishakorzhik`
