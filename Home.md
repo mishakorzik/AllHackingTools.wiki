@@ -7,7 +7,7 @@
 
 > **cd**
 
-> **./msdconsole**
+> **msdconsole**
 
 And you run AllHackingTools
 ----
