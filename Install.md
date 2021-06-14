@@ -15,7 +15,7 @@
 
 -----
 
-#### If everywhere will show: y / n then write: y
+#### If everywhere will show: y/n then write: y
 
 > **Manual - No Root**
 
@@ -27,7 +27,7 @@
 
 > **n - no**
 ---------
-#### if you ask: sudo / manual then write: manual
+#### if you ask: sudo/manual then write: manual
 
 > **If you do not have a root**
 
