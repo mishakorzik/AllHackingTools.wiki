@@ -21,6 +21,8 @@
 
 > **Sudo - Root**
 
+#### If you write: ERROR: Failed building wheel for cryptography;  then it's nothing
+
 > **y - yes**
 
 > **n - no**
