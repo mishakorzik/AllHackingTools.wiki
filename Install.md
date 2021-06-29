@@ -31,7 +31,7 @@
 
 > **If you do not have a root**
 
-#### if you ask: sudo / manual then write: sudo
+#### if you ask: sudo/manual then write: sudo
 
 > **If you have a root**
 
