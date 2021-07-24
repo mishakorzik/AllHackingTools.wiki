@@ -2,8 +2,9 @@
 
 ```bash
 msdconsole : start AllHackingTools
-msdServer  : Check AllHackingTools server
+msdServer  : Check AllHackingTools 
 msdc       : start AllHackingTools 
+Theme      : Selecet a termux theme
 
 Others commands:
 
