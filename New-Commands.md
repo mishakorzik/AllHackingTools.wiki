@@ -38,7 +38,9 @@ figlet -f block  AND  toilet -f block
 - [ ] Automatic
 
 
-##### Now when you write the qiq command in the terminal.  Many other commands will show you. The main commands should be written without a space, with a drawing, for example: qiq-install. When you write qiq-install, it will write to you Enter module name to install and write the name of the module you want to download, for example: git, python, wget
+##### Now when you write the qiq command in the terminal.  Many other teams will show you
+##### The main commands should be written without a space, with a drawing, for example: qiq-install
+##### When you write qiq-install, it will write to you Enter module name to install and write the name of the module you want to download, for example: git, python, wget
 
 **I tell at once, here qiq commands can be obsolete.**
 
