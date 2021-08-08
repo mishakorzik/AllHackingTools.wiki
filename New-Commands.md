@@ -2,9 +2,11 @@
 
 ```bash
 msdconsole : start AllHackingTools
-msdServer  : Check AllHackingTools 
+msdServer  : Check AllHackingTools server
 msdc       : start AllHackingTools 
-Theme      : Selecet a termux theme
+Theme      : Select Termux Theme
+Standart   : Select default keys
+edit       : Select nano keys
 
 Others commands:
 
@@ -37,6 +39,8 @@ figlet -f block  AND  toilet -f block
 
 
 ##### Now when you write the qiq command in the terminal.  Many other commands will show you. The main commands should be written without a space, with a drawing, for example: qiq-install. When you write qiq-install, it will write to you Enter module name to install and write the name of the module you want to download, for example: git, python, wget
+
+**I tell at once, here qiq commands can be obsolete.**
 
 ```
 >>> qiq-help      :view more qiq info
