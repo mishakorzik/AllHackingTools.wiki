@@ -18,5 +18,4 @@
 * `Tranks for read`
 ------
 ### Report bug for AllHackingTools
-* `misakorzik528@gmail.com`
 * `miguardzecurity@gmail.com`
