@@ -32,4 +32,4 @@ And you run AllHackingTools
 
 -------
 ##### Report bugs for AllHackingTools
-* `miguardzecurity@gmail.com`
+* `developer.mishakorzhik@gmail.com`
